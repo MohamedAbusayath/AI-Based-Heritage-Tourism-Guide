@@ -1,0 +1,122 @@
+body{
+    background-image: url(img/Shiva_Nataraja_Tanjore_Bruxelles_02_10_2011_01-removebg-preview.png);
+     background-repeat: no-repeat;
+     background-size:500px  ;
+     background-position: 400px 200px; 
+     background-color: black;
+}
+.tj1{
+    color: rgb(254, 188, 33);
+    text-align: center;
+}
+.tj1:hover{
+    color: rgb(246, 220, 160) ;
+}
+.a1{
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  margin-left: 40px;
+ 
+  transition: background-color 300ms;
+}
+.a1:hover{  
+   background-color:   rgb(254, 188, 33);
+   padding: 10px;
+}
+.img1{
+    width: 350px;
+    height: 350px;
+    margin-left: 40px;
+}
+.img1:hover{
+    opacity: 80%;
+}
+.tj2{
+    color: white;
+    text-align: center;
+    line-height: 25px;  
+    /* background-image: url(img/Shiva_Nataraja_Tanjore_Bruxelles_02_10_2011_01-removebg-preview.png);
+    background-size: 250px;
+    background-repeat: no-repeat;
+    background-position: 350px; */
+    
+}
+.tj3{
+    color: white;
+    line-height: 25px;
+    text-align: center;
+}
+.img2:hover{  
+    opacity: 80%;
+}
+.tj4{
+    color:rgb(254, 188, 33) ;
+    text-align: center;
+}
+.img3{
+    width: 300px;
+    height: 250px;
+}
+.img4{
+    width: 300px;
+    height: 300px;
+}
+.img5{
+    width: 300px;
+    height: 350px;
+}
+.tj5{
+    color: white;
+    line-height: 28px;
+    text-align: center;
+}
+.tj6{
+      color: white;
+    line-height: 28px;
+    text-align: center;
+}
+.tj7{
+    color: white;
+    line-height: 28px;
+    text-align: center;
+}
+.tj8{
+    color:rgb(254, 188, 33) ;
+    text-align: center;
+}
+.tj9{
+    color: white;
+    line-height: 28px;
+    text-align: center;
+}
+.img6{
+      width: 300px;
+}
+.tj10{
+      color:rgb(254, 188, 33) ;
+    text-align: center;
+}
+.img7{
+     width: 300px;
+     height: 350px;
+}
+.tj11{
+    color: white;
+    line-height: 28px;
+    text-align: center;
+}
+.tj12{
+   color:rgb(254, 188, 33) ;
+    text-align: center;
+}
+.img8{
+    width: 600px;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto; 
+}
+.img8:hover{
+    opacity: 80%; 
+}
+

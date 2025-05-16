@@ -1,0 +1,21 @@
+.hs1{
+text-align: center;
+color: rgb(132, 99, 14);
+}
+.mnav1{
+  text-decoration: none;
+  color: rgb(225, 159, 18);
+  padding: 10px;
+  margin-left: 40px;
+ 
+  transition: background-color 300ms;
+}
+.mnav1:hover{  
+   background-color: rgb(117, 106, 95);
+   padding: 10px;
+}
+.hs2{
+    text-align: center;
+    color: black ;
+  
+}

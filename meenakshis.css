@@ -1,0 +1,72 @@
+.mnav1{
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  margin-left: 40px;
+ 
+  transition: background-color 300ms;
+}
+.mnav1:hover{  
+   background-color: black;
+   padding: 10px;
+}
+.m1{
+  color: black;
+  text-align: center;
+  border-style: 2px solid;
+}
+.mn1{
+  width: 250px;
+  height: 360px;
+  margin-left: 50px;
+}
+
+.img1{
+    width: 250px;
+    height: 380px;
+    padding: 80px;
+}
+.img2{
+     width: 250px;
+    height: 380px;
+     padding: 80px;
+}
+.img3{
+     width: 250px;
+    height: 380px; 
+     padding: 80px;
+}
+.sp1{
+color: white;
+text-align: center;
+}
+.mnh31{
+  color:black;
+text-align: center;
+}
+.mnh21{
+  color:black;
+  text-align: center;
+}
+
+.screen{
+  width: 700px;
+display: block;
+margin-left: auto;
+margin-right: auto; 
+}
+.mnvdo{
+width: 1200px;
+display: block;
+margin-left: auto;
+margin-right: auto; 
+}
+.div1{
+ color: white;
+
+}
+body{
+  background-image: url(img/mnimg2.jpg);
+  background-repeat: no-repeat;
+ background-size:1350px 2550px ;
+}

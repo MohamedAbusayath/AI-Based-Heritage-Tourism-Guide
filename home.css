@@ -1,0 +1,386 @@
+.a1{
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  margin-left: 40px;
+ 
+  transition: background-color 300ms;
+}
+.a1:hover{  
+   background-color:   rgb(145, 134, 12);
+   padding: 10px;
+}
+.navbar{
+    background-image: url(img/pexels-mugesh-dsraj-218642671-11885720\ \(2\).jpg);
+    min-height: 380px;
+}
+.a2{
+    text-decoration: none;
+    margin-left: 450px;
+    font-size: 40px;
+    color: white;
+    text-decoration: underline 0.15em rgba(0, 0, 0, 0);
+    transition: color 300ms;
+}
+.a2:hover{  
+   color:   rgb(229, 220, 124);
+}
+.navbar2{
+    margin-top: 130px;
+}
+.a3{
+    color: rgb(229, 220, 124);
+    text-align: center;
+}
+.search-container {
+    display: flex;
+    align-items: center;
+    margin-left: 450px;
+  }
+
+  .search-container input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+  }
+
+  .search-container button {
+    padding: 10px 15px;
+    border: none;
+    background-color:rgb(237, 178, 41);
+    color: white;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    outline: none;
+  }
+
+  .search-container button:hover {
+    background-color:rgb(229, 220, 124)
+  }
+  .record-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(237, 178, 41);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-left: 600px;
+  }
+
+  .record-button:hover {
+    background-color:rgb(229, 220, 124);
+  }
+
+  .record-button:active {
+    transform: scale(0.9);
+  }
+
+  .record-button i {
+    font-size: 24px;
+  }
+  .a4{
+    color: aliceblue;
+    text-align: center;
+  }
+  .p0{
+    text-align: center;
+    margin-top: -320px; 
+    text-decoration: underline 0.15em rgba(0, 0, 0, 0);
+    transition: color 300ms;
+    margin-left: 120px;
+  }
+  .p0:hover{
+    color: rgb(126, 105, 20);
+  }
+  .p1{
+    text-align: center;
+    margin-left: 150px;
+    font-size: 20px;
+  }
+  td{
+    padding: 29px;
+  }
+  .p3{
+    text-decoration: none;
+    color: rgb(255, 198, 112);
+  }
+  .p3:hover{
+    color: rgb(255, 238, 0);
+  }
+  .img1{
+    filter: grayscale();
+    transition: .5s ease-in-out;
+    z-index: -1;
+  }
+  .img1:hover {
+    filter: grayscale(0%);
+}
+/* .tm{
+  color: #595656;
+  text-align: center;
+}
+.c1{
+  color: rgb(84, 83, 83);
+  text-align: center;
+  margin-top: -100px;
+}
+.logo{
+  margin-left: 450px;
+  margin-top: 180px;
+}
+.logo:hover{
+  background-color: rgb(60, 61, 61);
+  border-radius: 50px;
+}
+.logo1{
+  margin-left: -30px;
+  margin-top: 180px;
+}
+.logo1:hover{
+  background-color: rgb(60, 61, 61);
+  border-radius: 50px;
+}
+.logo2{
+  margin-left: -40px;
+  margin-top: 180px;
+}
+.logo2:hover{
+  background-color: rgb(60, 61, 61);
+  border-radius: 50px;
+}
+.logo3{
+  margin-left: -40px;
+  margin-top: 180px;
+}
+.logo3:hover{
+  background-color: rgb(60, 61, 61);
+  border-radius: 50px;
+}
+ .terms{
+  text-decoration: none;
+  color: rgb(84, 83, 83) ;
+ }
+ .terms:hover{
+  color: rgb(237, 178, 41);
+ }
+.toll{
+  color: rgb(84, 83, 83);
+  text-align: center;  
+}
+footer{
+  background-color: black;
+  padding: 90px;
+}
+.imgg{
+  margin-top: -100px;
+} */
+ .tm1{
+  text-align: center;
+  margin-top: -10px;
+ }
+ .tm1:hover{
+  color:#EFB551;
+  width: 100%;
+ 
+ }
+ .arc{
+  width:370px;
+  margin-left: 437px;
+ }
+ .theory{
+text-align: center;
+ }
+ .tm2{
+  text-decoration: none;
+  color: black;
+ }
+ .t1{
+  text-align: left; 
+  color: rgb(71, 50, 10);
+ }
+ .t01{
+  margin-left: 160px;
+  line-height: 26px;
+ }
+ .t2{
+  text-align: left; 
+  color: rgb(71, 50, 10);
+ }
+ .t02{
+  margin-left: 160px;
+  line-height: 26px;
+ }
+ .t3{
+  text-align: left; 
+  color: rgb(71, 50, 10);
+ }
+ .t03{
+  margin-left: 160px;
+  line-height: 26px;
+ }
+ .t4{
+  text-align: left; 
+  color: rgb(71, 50, 10);
+ }
+ .t04{
+  margin-left: 160px;
+  line-height: 26px;
+ }
+ .t5{
+  text-align: left; 
+  color: rgb(71, 50, 10);
+ }
+ .t05{
+  margin-left: 160px;
+  line-height: 26px;
+ }
+ footer{
+  background-color: black;
+  padding: 50px;
+ }
+ .footerimg{
+  width: 300px;
+  margin-left: -40px;
+ }
+ .toll{
+  text-align: center;
+  color: #686666;
+  margin: 250px;
+ }
+ .toll1{
+  text-align: center; 
+  color: #686666;
+  margin-top: -100px;
+ }
+ .div2{
+  margin-top: -250px;
+ }
+ .div3{
+margin-top: 50px;
+ }
+ .logo{
+  margin-left: 360px;
+ }
+ .logo:hover{
+  background-color: #686666;
+  border-radius: 50px;
+ }
+ .logo1:hover{
+  background-color: #686666;
+  border-radius: 50px;
+ }
+ .logo2:hover{
+  background-color: #686666;
+  border-radius: 50px;
+ }
+ .logo3:hover{
+  background-color: #686666;
+  border-radius: 50px;
+ }
+ .last{
+  background-color: black;
+ }
+ .l1{
+  text-align: center;
+  color: aliceblue;
+  margin-top: -30px;
+ }
+ .vdo1{
+  width: 1240px;
+  
+ }
+ footer {
+  background-color: black;
+  color: rgb(159, 159, 159); 
+  padding: 20px; 
+  text-align: center; 
+}
+.lg1{
+  width: 30px;
+}
+.lg2{
+  width: 30px;
+}
+.lg3{
+  width: 30px;
+}
+.lg1:hover{
+  background-color: #ec54c4;
+  border-radius: 80px;
+}
+.lg2:hover{
+  background-color: #552df4;
+  border-radius: 80px;
+}
+.lg3:hover{
+  background-color: #552df4;
+  border-radius: 80px;
+}
+.TIRUCHI{
+  margin-bottom: -165px;
+  height: 160px;
+  margin-left: -280px;
+  opacity: 30%;
+}
+.m1{
+  color: gold;
+  text-align: center;
+  border-style: 2px solid;
+ 
+
+}
+.mn1{
+  width: 250px;
+  height: 380px;
+  margin-left: 50px;
+  
+
+}
+.mnav1{
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  margin-left: 40px;
+ 
+  transition: background-color 300ms;
+}
+.mnav1:hover{  
+   background-color:  gold;
+   padding: 10px;
+}
+.sp1{
+font-size: 30px;
+}
+.mnh31{
+  color: gold;
+}
+.mnimg1{
+  width: 250px;
+  margin-left: 50px;
+  margin-top: 80px;
+ 
+}
+.mnimg2{
+  width: 250px;
+  margin-left: 50px;
+  margin-top: 80px;
+}
+.mnh21{
+  color: gold;
+  text-align: center;
+}
+.screen{
+  width: 700px;
+  margin-top: -250px;
+  margin-left: 480px;
+  
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Magnifier on Hover</title>
+  <link rel="stylesheet" href="new.css">
+</head>
+<body>
+  <div class="magnifier-container">
+    <img src="https://cdn.exoticindia.com/images/products/original/books-2016/nam251g.webp" alt="Magnify Me" class="image">
+    <div class="magnifier"></div>
+  </div>
+  <script>
+  const container = document.querySelector('.magnifier-container');
+  const magnifier = document.querySelector('.magnifier');
+  const image = document.querySelector('.image');
+
+  magnifier.style.backgroundImage = `url(${image.src})`;
+
+  container.addEventListener('mousemove', function(e) {
+    const rect = container.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    magnifier.style.left = `${x - 50}px`;
+    magnifier.style.top = `${y - 50}px`;
+    magnifier.style.backgroundPosition = `-${x * 2 - 50}px -${y * 2 - 50}px`;
+  }
+  );
+</script>
+
+</body>
+</html>
