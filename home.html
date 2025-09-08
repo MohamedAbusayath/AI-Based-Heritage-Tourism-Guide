@@ -5,6 +5,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="home.css">
     <title>Document</title>
+    <style>
+      #answer-container {
+    margin: 20px auto;
+    max-width: 600px;
+    padding: 20px;
+    background-color: #f1f5f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+    white-space: pre-wrap;
+  }
+  .heritage-section {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background: url("img/dinamani_import_2021_10_2_original_sk7.avif");
+  background-size: cover;
+  border-radius: 15px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h4 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 16px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+.card a {
+  color: #ffcc00;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+    </style>
 </head>
 <body>
 
@@ -13,12 +77,9 @@
     
     <a class="a1" href="home.html">Home</a>
     <a class="a1" href="about.html">About Tamil Nadu</a>
-    <a class="a1" href="">Historical Sites</a>
-    <a class="a1" href="">Temples & Architecture</a>
-    <a class="a1" href="">Arts & Culture</a>
-    <a class="a1" href="">Festivals</a>
-    <a class="a1" href="">Tourism</a>
-    <a class="a1" href="">Contact Us</a>
+    <a class="a1" href="near-by-fd/index.html">Near By Places</a>
+    <a class="a1" href="tmp.html">Temples & Architecture</a>
+      
     <div class="navbar2">
         <a class="a2" href="">Heritage Sites Tamilnadu</a>
         <p class="a3">" The Land of Heritage and Culture 
@@ -27,43 +88,48 @@
     </div>
 </div>
 <div class="search-container">
-    <input type="text" placeholder="Search...">
-    <button type="button">Go</button>
-  </div> <br> 
+  <input type="text" id="search-input" placeholder="Search...">
+  <button type="button" id="search-button">Go</button>
+</div>
+
+<div id="answer-container"></div> <br> 
   <h2 class="a4">AI voice Assistant</h2>
-  <button class="record-button">
+ <a href="voice.html"><button class="record-button">
     <img width="25px" src="https://img.icons8.com/?size=100&id=nzfsPzCeUN5R&format=png&color=FFFFFF" alt=""> <!-- Unicode microphone icon -->
-  </button> <br>
+  </button></a>  <br>
 </div> 
 <div >
   <img class="arc" src="img/Transparent_Temple_Png_-_Hindu_Temple_Arch_Png__Png_Download___Transparent_Png_Image_-_PNGitem-removebg-preview.png" alt="">
 </div>
 <div>
  <h2 class="tm1">Tamilnadu Historical Heritage Sites</h2> 
-</div>
- <table style="background-image: url(img/dinamani_import_2021_10_2_original_sk7.avif) ;">
-  <tr>
-    <td><img class="img1" width="250px" src="img/mn.jpg" alt=""  > <h4 style="margin-top: -60px; color: white; margin-left: 20px;z-index: 1; position: relative;" >Madurai Meenakshi Amman Temple <a class="p3" href="meenakshis.html">Read more </a></h4></td>
+</div>   
+ <table  style="background-image: url(img/dinamani_import_2021_10_2_original_sk7.avif) ;">
+  
+
+  <tr >
+    <td><img class="img1" width="250px" height="320px" src="img/Kamakshi Amman Temple, Kanchipuram,India.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Kanchipuram Kamakshi Amman Temple <a class="p3" href="kanchi1.html">Read more </a></h4></td>
+    <td><img class="img1" width="250px" height="320px" src="img/Mahabalipuram Shore Temple.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Mahabalipuram Shore Temple <a class="p3" href="maha.html">Read more </a></h4></td>
+    <td><img class="img1" width="250px" height="320px" src="img/Vellore, Jalakandeswarar Temple_.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Vellore Jalakandeswarar Temple <a class="p3" href="vl.html">Read more </a></h4></td>
+    <td><img class="img1" width="250px" height="320px" src="img/gangai.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px;z-index: 1; position: relative;">Gangaikonda Cholapuram <br> <a class="p3" href="chl.html">Read more </a></h4></td>
+  </tr>
+  <tr >
+    <td><img class="img1" width="250px" src="img/rama.jpg" height="320px" alt=""  > <h4 style="margin-top: -60px; color: white; margin-left: 20px;z-index: 1; position: relative;" >RameshwaramRamanathaswamy Temple  <a class="p3" href="rm.html">Read more </a></h4></td>
+    <td><img class="img1" width="250px " height="320px" src="img/Photo by Ethirajan Srinivasan @sculptographer.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Darasuram Airavatesvara Temple <a class="p3" href="dr.html">Read more </a></h4></td>
+    <td><img class="img1" width="250px" height="320px" src="img/Fort St_ George, Chennai – A Glimpse into the Past.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;"> Chennai Fort St. George <br><a class="p3" href="ft.html">Read more </a></h4></td>
+    <td><img class="img1" width="250px" height="320px" src="img/Indian Home Designs.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Karaikudi Chettinad mansions <a class="p3" href="kr.html">Read more </a></h4></td>
+  </tr>
+    <tr >
+    <td ><img class="img1" width="250px" src="img/mn.jpg" alt=""  > <h4 style="margin-top: -60px; color: white; margin-left: 20px;z-index: 1; position: relative;" >Madurai Meenakshi Amman Temple <a class="p3" href="meenakshis.html">Read more </a></h4></td>
     <td><img class="img1" width="250px " height="320px" src="img/thanj.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Thanjavur Brihadeeswarar Temple <a class="p3" href="thanj.html">Read more </a></h4></td>
     <td><img class="img1" width="250px" height="320px" src="img/Sunset in Srirangam, India.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Srirangam Ranganathaswamy Temple <a class="p3" href="ranga.html">Read more </a></h4></td>
-    <td><img class="img1" width="250px" height="320px" src="img/Nataraja Temple, Chidambaram_.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Chidambaram Thillai Nataraja Temple <a class="p3" href="">Read more </a></h4></td>
-  </tr>
-  <tr>
-    <td><img class="img1" width="250px" height="320px" src="img/Kamakshi Amman Temple, Kanchipuram,India.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Kanchipuram Kamakshi Amman Temple <a class="p3" href="">Read more </a></h4></td>
-    <td><img class="img1" width="250px" height="320px" src="img/Mahabalipuram Shore Temple.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Mahabalipuram Shore Temple <a class="p3" href="">Read more </a></h4></td>
-    <td><img class="img1" width="250px" height="320px" src="img/Vellore, Jalakandeswarar Temple_.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Vellore Jalakandeswarar Temple <a class="p3" href="">Read more </a></h4></td>
-    <td><img class="img1" width="250px" height="320px" src="img/gangai.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px;z-index: 1; position: relative;">Gangaikonda Cholapuram <br> <a class="p3" href="">Read more </a></h4></td>
-  </tr>
-  <tr>
-    <td><img class="img1" width="250px" src="img/rama.jpg" height="320px" alt=""  > <h4 style="margin-top: -60px; color: white; margin-left: 20px;z-index: 1; position: relative;" >RameshwaramRamanathaswamy Temple  <a class="p3" href="">Read more </a></h4></td>
-    <td><img class="img1" width="250px " height="320px" src="img/Photo by Ethirajan Srinivasan @sculptographer.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Darasuram Airavatesvara Temple <a class="p3" href="">Read more </a></h4></td>
-    <td><img class="img1" width="250px" height="320px" src="img/Fort St_ George, Chennai – A Glimpse into the Past.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;"> Chennai Fort St. George <br><a class="p3" href="">Read more </a></h4></td>
-    <td><img class="img1" width="250px" height="320px" src="img/Indian Home Designs.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Karaikudi Chettinad mansions <a class="p3" href="">Read more </a></h4></td>
+    <td><img class="img1" width="250px" height="320px" src="img/Nataraja Temple, Chidambaram_.jpg" alt=""><h4 style="margin-top: -60px; color: white; margin-left: 20px; z-index: 1; position: relative;">Chidambaram Thillai Nataraja Temple <a class="p3" href="new.html">Read more </a></h4></td>
   </tr>
  </table> 
+  
 <br><br><br>
 <footer>
-  <!-- <img class="TIRUCHI" src="img/TIRUCHI.jpg" alt=""> -->
+ 
  Call Free No: 9345994347(Within India only) Department of Tourism, Government of Tamil Nadu, #2, <br> <br> Wallajah Road,  Chennai - 600002 <br> <br>
   Fax: +044 25333385, 25333567 | Email: tourism@tn.gov.in <br><br><br>
 
@@ -77,5 +143,37 @@
   <source src="img/End-of-Epic-Bgm-Ringtone.mp3"  type="audio/mpeg" >
   
 </audio>
+ <script>
+  document.getElementById("search-button").addEventListener("click", async () => {
+    const question = document.getElementById("search-input").value.trim();
+    const answerContainer = document.getElementById("answer-container");
+
+    if (!question) {
+      answerContainer.textContent = "Please enter a question.";
+      return;
+    }
+
+    try {
+      const response = await fetch("/ask", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ question })
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.answer) {
+        answerContainer.textContent = data.answer;
+      } else {
+        answerContainer.textContent = data.error || "An error occurred.";
+      }
+    } catch (error) {
+      console.error("Error:", error);
+      answerContainer.textContent = "Failed to fetch response.";
+    }
+  });
+</script>
 </body>
 </html>

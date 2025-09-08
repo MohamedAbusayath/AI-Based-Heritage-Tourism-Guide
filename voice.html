@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voice Assistant</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-image: url(img/image.png);
+      background-repeat: no-repeat;
+     
+      background-size: 100%;
+    }
+    .search-container {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    #search-input {
+      padding: 10px 15px;
+      font-size: 16px;
+      width: 300px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    #search-button,
+    .record-button {
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #search-button:hover,
+    .record-button:hover {
+      background-color: #0056b3;
+    }
+
+    .record-button img {
+      filter: invert(1);
+    }
+
+    #answer-container {
+      max-width: 600px;
+      background-color: #eef2f7;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      font-size: 16px;
+      color: #333;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Ask something..." />
+    <button type="button" id="search-button">Go</button>
+    <button class="record-button" id="voice-button">
+      <img width="25px" src="https://img.icons8.com/?size=100&id=nzfsPzCeUN5R&format=png&color=FFFFFF" alt="Mic">
+    </button>
+  </div>
+
+  <div id="answer-container">Response will appear here...</div>
+
+  <script>
+    const searchInput = document.getElementById("search-input");
+    const answerBox = document.getElementById("answer-container");
+
+    document.getElementById("search-button").addEventListener("click", async () => {
+      const input = searchInput.value.trim();
+      if (!input) {
+        answerBox.textContent = "Please enter a question.";
+        return;
+      }
+
+      answerBox.textContent = "Loading...";
+
+      try {
+        const response = await fetch("http://localhost:5000/api/ask", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ text: input })
+        });
+
+        const data = await response.json();
+        answerBox.textContent = data.response;
+        speakText(data.response); // 🗣 Speak the response
+      } catch (err) {
+        console.error("Error:", err);
+        answerBox.textContent = "Failed to get a response.";
+      }
+    });
+
+    // 🎤 Voice recognition using Web Speech API
+    document.getElementById("voice-button").addEventListener("click", () => {
+      if (!('webkitSpeechRecognition' in window)) {
+        alert("Speech recognition not supported in this browser.");
+        return;
+      }
+
+      const recognition = new webkitSpeechRecognition(); // Chrome only
+      recognition.lang = 'en-US';
+      recognition.interimResults = false;
+      recognition.maxAlternatives = 1;
+
+      recognition.start();
+
+      recognition.onresult = (event) => {
+        const transcript = event.results[0][0].transcript;
+        searchInput.value = transcript;
+        document.getElementById("search-button").click(); // Auto-submit
+      };
+
+      recognition.onerror = (event) => {
+        console.error("Speech recognition error:", event.error);
+        answerBox.textContent = "Voice input failed. Please try again.";
+      };
+    });
+
+    // 🗣 Speak the Gemini response using SpeechSynthesis
+    function speakText(text) {
+      if (!window.speechSynthesis) {
+        console.warn("Text-to-speech not supported.");
+        return;
+      }
+
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "en-US";
+      utterance.pitch = 1;
+      utterance.rate = 1;
+      utterance.volume = 1;
+
+      const voices = speechSynthesis.getVoices();
+      if (voices.length > 0) {
+        utterance.voice = voices.find(voice => voice.lang === "en-US") || voices[0];
+      }
+
+      speechSynthesis.speak(utterance);
+    }
+
+    // Preload voices (fixes delay on some browsers)
+    window.speechSynthesis.onvoiceschanged = () => {
+      speechSynthesis.getVoices();
+    };
+  </script>
+</body>
+</html>
